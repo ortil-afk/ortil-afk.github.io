@@ -83,14 +83,14 @@ window.SITE_DATA.education = {
 		{
 			date: 'March 2020 - Present',
 			title: 'Capture the Flag & Lab Practice',
-			organization: 'Hack The Box · CryptoHack · TryHackMe',
+			organization: 'Hack The Box · TryHackMe · CryptoHack',
 			type: 'CTF & Labs',
 			icon: 'fas fa-flag',
 			image: '',
 			alt: '',
 			summary:
-				'Active lab training on Hack The Box and cryptography challenges on CryptoHack, building on early foundations from TryHackMe across Linux, Windows, web apps, Active Directory, and IoT.',
-			tags: ['Hack The Box', 'CryptoHack', 'TryHackMe', 'Active Directory', 'Linux & Windows'],
+				'Active lab training on Hack The Box and expanding cryptography challenges on CryptoHack, building on early foundations from TryHackMe across Linux, Windows, web apps, Active Directory, and IoT.',
+			tags: ['Hack The Box', 'TryHackMe', 'CryptoHack', 'Active Directory', 'Linux & Windows'],
 			htb: {
 				enabled: true,
 				username: '',
@@ -99,6 +99,14 @@ window.SITE_DATA.education = {
 				globalRank: '',     // Optional: e.g. '#350'
 				profileUrl: 'https://profile.hackthebox.com/profile/019e3dd8-71c1-72bb-b5a7-61886eee183c',
 				badgeImageUrl: ''
+			},
+			platformCard: {
+				platform: 'CryptoHack',
+				status: 'Public Profile',
+				stat: '',           // Optional: add score/rank later if desired
+				icon: 'fas fa-key',
+				accent: '#f2c94c',
+				url: 'https://cryptohack.org/user/buggy/'
 			},
 			tryhackmeUserId: '178164'
 		}

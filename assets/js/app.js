@@ -420,7 +420,7 @@
 			: '';
 
 		if (!customCardsHtml && !htbHtml && !thmHtml) return '';
-		return '<div class="platform-badges-row">' + customCardsHtml + htbHtml + thmHtml + '</div>';
+		return '<div class="platform-badges-row">' + htbHtml + thmHtml + customCardsHtml + '</div>';
 	}
 
 	function buildWhoamiScene() {
