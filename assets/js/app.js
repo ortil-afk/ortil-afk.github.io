@@ -357,12 +357,16 @@
 		}
 
 		var htbHtml = '';
-		if (item.htb && item.htb.enabled && (item.htb.rank || item.htb.badgeImageUrl || item.htb.userId)) {
+		if (
+			item.htb &&
+			item.htb.enabled &&
+			(item.htb.profileUrl || item.htb.rank || item.htb.badgeImageUrl || item.htb.userId)
+		) {
 			var htbProfileUrl =
 				item.htb.profileUrl ||
 				(item.htb.userId
-					? 'https://app.hackthebox.com/users/' + encodeURIComponent(item.htb.userId)
-					: 'https://app.hackthebox.com/');
+					? 'https://profile.hackthebox.com/profile/' + encodeURIComponent(item.htb.userId)
+					: 'https://profile.hackthebox.com/');
 
 			var htbCardInner =
 				'<span class="htb-cube" aria-hidden="true"><i class="fas fa-cube"></i></span>' +

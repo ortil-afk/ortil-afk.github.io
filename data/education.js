@@ -94,10 +94,10 @@ window.SITE_DATA.education = {
 			htb: {
 				enabled: true,
 				username: '',
-				userId: '383781',
+				userId: '',
 				rank: '',           // Optional: e.g. 'Pro Hacker', 'Elite Hacker', 'Guru'
 				globalRank: '',     // Optional: e.g. '#350'
-				profileUrl: '',     // Defaults to https://app.hackthebox.com/users/383781
+				profileUrl: 'https://profile.hackthebox.com/profile/019e3dd8-71c1-72bb-b5a7-61886eee183c',
 				badgeImageUrl: ''
 			},
 			tryhackmeUserId: '178164'
